@@ -10,7 +10,7 @@
 
   #Jobs
     Jobs:
-      build:
+      exemple_job:
         runs-on: ubuntu-slim
         steps:
         #steps exemple

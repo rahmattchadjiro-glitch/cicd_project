@@ -16,3 +16,5 @@ jobs:
         #steps exemple
       - name: Example
         run: echo "My CICD"
+      - name: Show ip
+        run: ip a 

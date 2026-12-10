@@ -19,9 +19,9 @@ jobs:
       - name: Show ip
         run: ip a 
 
-
 test_api:
   runs-on: ubuntu-slim
   steps:
+    - use:  actions/checkout@v4
     - name: "Test api endpoints"
       run: node test.js

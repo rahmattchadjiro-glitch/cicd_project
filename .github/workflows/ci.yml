@@ -1,0 +1,18 @@
+# push
+#1. Lancer les tests
+#2 build
+#3 push sur docker hub
+
+#Declancheur
+    on:
+      push:
+        branches: ['main']
+
+  #Jobs
+    Jobs:
+      build:
+        runs-on: ubuntu-slim
+        steps:
+        #steps exemple
+          - name: Example
+            run: echo "My CICD"

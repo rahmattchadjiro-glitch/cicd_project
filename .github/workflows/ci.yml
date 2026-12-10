@@ -4,15 +4,15 @@
 #3 push sur docker hub
 
 #Declancheur
-    on:
-      push:
-        branches: ['main']
+on:
+  push:
+    branches: ['main']
 
   #Jobs
-    Jobs:
-      exemple_job:
-        runs-on: ubuntu-slim
-        steps:
+jobs:
+  exemple_job:
+    runs-on: ubuntu-slim
+    steps:
         #steps exemple
-          - name: Example
-            run: echo "My CICD"
+      - name: Example
+        run: echo "My CICD"

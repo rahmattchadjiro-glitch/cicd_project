@@ -19,9 +19,19 @@ jobs:
       - name: Show ip
         run: ip a 
 
-test_api:
-  runs-on: ubuntu-slim
-  steps:
-    - use:  actions/checkout@v4
-    - name: "Test api endpoints"
-      run: node test.js
+  test_api:
+    runs-on: ubuntu-slim
+    steps:
+      - use:  actions/checkout@v4
+      - name: "Test api endpoints"
+        run: node test.js
+
+  build_docker_image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verifier la validiter de l'image
+        run:  docker build --check .
+      - name: Construire l'image docker
+        run: docker build -t api:v1
+

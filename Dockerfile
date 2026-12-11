@@ -1,8 +1,8 @@
 FROM node:latest
 
-WORKDIR api
+WORKDIR /api
 
-COPY ..
+COPY . .
 
 RUN npm install
 
